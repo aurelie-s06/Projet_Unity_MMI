@@ -152,8 +152,6 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 17a1c9f7ab38a2b03bf3b8e0094b0fdc, type: 2}
   - {fileID: 11400000, guid: d115a95966c3df27181e0341944aea6f, type: 2}
   - {fileID: 11400000, guid: 06d755d5488a71712959aef3d3068178, type: 2}
-  - {fileID: 11400000, guid: 06d755d5488a71712959aef3d3068178, type: 2}
-  - {fileID: 11400000, guid: 06d755d5488a71712959aef3d3068178, type: 2}
   - {fileID: 11400000, guid: 7ed758919b27b122c9daef3982ca5f7a, type: 2}
   m_RolePrefab: {fileID: 4836256968630909501, guid: 5f2f9ee86e83bbe2fa8c1063fcb4597b, type: 3}
   m_Root: {fileID: 2058149521}

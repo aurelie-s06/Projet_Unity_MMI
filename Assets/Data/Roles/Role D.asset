@@ -12,6 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a5be8a386f8880c6f857b9023a6e1d53, type: 3}
   m_Name: Role D
   m_EditorClassIdentifier: Assembly-CSharp::Role
-  m_RoleName: Yellow
-  m_Color: {r: 0.88235295, g: 0.69411767, b: 0.17254902, a: 1}
+  m_RoleName: "Temps gagn\xE9"
+  m_Color: {r: 0.24705882, g: 0.41960785, b: 0.30980393, a: 1}
   m_IsHidden: 0
+  m_Effect: "Ajouter 2 minutes au chronom\xE8tre."
+  m_Category: BONUS

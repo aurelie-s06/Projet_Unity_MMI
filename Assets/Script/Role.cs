@@ -8,4 +8,6 @@ public class Role : ScriptableObject
     public string m_RoleName = "Default";
     public Color m_Color = Color.magenta;
     public bool m_IsHidden = false;
+    [TextArea] public string m_Effect = "Aucun effet";
+    public string m_Category = "MALUS";
 }

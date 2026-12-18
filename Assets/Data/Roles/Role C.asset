@@ -12,6 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a5be8a386f8880c6f857b9023a6e1d53, type: 3}
   m_Name: Role C
   m_EditorClassIdentifier: Assembly-CSharp::Role
-  m_RoleName: Black
-  m_Color: {r: 0.18431373, g: 0.21176471, b: 0.2509804, a: 1}
+  m_RoleName: "\xC9claircie"
+  m_Color: {r: 0.24705882, g: 0.41960785, b: 0.30980393, a: 1}
   m_IsHidden: 1
+  m_Effect: "Retirer imm\xE9diatement 2 jetons brume d'un lieu au choix."
+  m_Category: BONUS
