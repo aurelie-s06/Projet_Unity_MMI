@@ -17,3 +17,5 @@ MonoBehaviour:
   m_IsHidden: 0
   m_Effect: "Ton pont est bloqu\xE9 jusqu'au prochain lancer de d\xE9."
   m_Category: MALUS
+  m_Icon: {fileID: 21300000, guid: 82adb87e91eb54844b1b7ea10c3530a6, type: 3}
+  m_Target: Pour Ignis

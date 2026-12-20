@@ -17,3 +17,5 @@ MonoBehaviour:
   m_IsHidden: 0
   m_Effect: "Retirer 2 minutes au chronom\xE8tre."
   m_Category: MALUS
+  m_Icon: {fileID: 21300000, guid: 71e6d399a4eb843b5a26a63e814732a2, type: 3}
+  m_Target: 

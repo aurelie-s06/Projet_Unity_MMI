@@ -17,3 +17,5 @@ MonoBehaviour:
   m_IsHidden: 1
   m_Effect: "Retirer imm\xE9diatement 2 jetons brume d'un lieu au choix."
   m_Category: BONUS
+  m_Icon: {fileID: 21300000, guid: 4205b355b90454c5381a4b006bbc1dfd, type: 3}
+  m_Target: 
